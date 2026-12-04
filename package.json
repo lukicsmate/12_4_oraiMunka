@@ -1,0 +1,25 @@
+{
+  "name": "12_4_oraimunka",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lukicsmate/12_4_oraiMunka.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/lukicsmate/12_4_oraiMunka/issues"
+  },
+  "homepage": "https://github.com/lukicsmate/12_4_oraiMunka#readme",
+  "dependencies": {
+    "react-bootstrap": "^2.10.10",
+    "react-router-dom": "^7.18.7"
+  }
+}
